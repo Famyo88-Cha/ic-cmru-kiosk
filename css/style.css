@@ -902,10 +902,14 @@ border-radius:24px;
     height:100%;
 
     object-fit:cover;
+
+    z-index:1;
 }
 .attract-overlay{
 
  position:absolute;
+
+ z-index:2;
 
  inset:0;
 
@@ -928,7 +932,6 @@ border-radius:24px;
     rgba(7,28,59,0.55)
  );
 
- z-index:2;
 }
 .attract-overlay h1{
 
