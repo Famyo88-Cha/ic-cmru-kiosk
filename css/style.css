@@ -832,13 +832,15 @@ border-radius:24px;
 
 #attract-mode{
 
-    opacity:0;
+  display:none;
 
-    transition:
-        opacity .8s ease;
-}
+    position:fixed;
 
-#attract-mode.show{
+    inset:0;
+
+    z-index:99999;
+
+    background:#000;
 
     opacity:1;
 }
