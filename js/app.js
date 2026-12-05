@@ -1,6 +1,6 @@
 var appData = null;
 var currentMapItem = null;
-var currentLang = "th";
+var currentLang = "en";
 
 var historyStack = [
     "screen-home"
