@@ -829,3 +829,86 @@ border-radius:24px;
     }
 
 }
+
+#attract-mode{
+
+ display:none;
+
+ position:fixed;
+
+ inset:0;
+
+ z-index:99999;
+
+ background:
+ linear-gradient(
+ 135deg,
+ #071c3b,
+ #102f5c
+ );
+
+ color:white;
+}
+
+.attract-content{
+
+ height:100%;
+
+ display:flex;
+
+ flex-direction:column;
+
+ justify-content:center;
+
+ align-items:center;
+
+ text-align:center;
+}
+
+.attract-logo{
+
+ width:220px;
+
+ animation:
+ floatLogo 3s ease-in-out infinite;
+}
+
+.touch-message{
+
+ margin-top:30px;
+
+ font-size:24px;
+
+ animation:
+ pulse 1.5s infinite;
+}
+
+@keyframes floatLogo{
+
+ 0%{
+  transform:translateY(0);
+ }
+
+ 50%{
+  transform:translateY(-10px);
+ }
+
+ 100%{
+  transform:translateY(0);
+ }
+}
+
+@keyframes pulse{
+
+ 0%{
+  opacity:.4;
+ }
+
+ 50%{
+  opacity:1;
+ }
+
+ 100%{
+  opacity:.4;
+ }
+}
