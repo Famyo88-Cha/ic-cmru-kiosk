@@ -10,18 +10,25 @@ var idleTimer = null;
 var attractModeActive = false;
 
 document.addEventListener(
-    "DOMContentLoaded",
-    function(){
 
-       // alert("APP START");
-        
-        loadData();
+ "DOMContentLoaded",
 
-        setupButtons();
+ function(){
 
-        setupAutoRefresh();
+  loadData();
 
-    }
+  setupButtons();
+
+  setupAutoRefresh();
+
+  updateLanguageTexts();
+
+  document
+   .getElementById("langToggle")
+   .innerHTML = "TH";
+
+ }
+
 );
 
 function loadData(){
