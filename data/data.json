@@ -172,7 +172,7 @@
 
     "ABM": [
   {
-    "name_th": "ผศ.พิชญา มณีรัตน์",
+    "name_th": "Asst.Prof.Phichaya Maneerat",
     "name_en": "Asst.Prof.Phichaya Maneerat",
     "image": "images/faculty/Phichaya.jpg",
     "room": "IC-LEC-01",
@@ -184,7 +184,7 @@
     "y": 45
   },
   {
-    "name_th": "",
+    "name_th": "Asst.Prof.Jittikhun Niyomsiri",
     "name_en": "Asst.Prof.Jittikhun Niyomsiri",
     "image": "images/faculty/Jittikhun_Niyomsiri.jpg",
     "room": "",
@@ -196,7 +196,7 @@
     "y": 75
   },
   {
-    "name_th": "",
+    "name_th": "Kanokwan Kadeedeng",
     "name_en": "Kanokwan Kadeedeng",
     "image": "images/faculty/Kanokwan_Kadeedeng.jpg",
     "room": "",
@@ -208,7 +208,7 @@
     "y": 53
   },
   {
-    "name_th": "",
+    "name_th": "Chalitda Warapinpunturak",
     "name_en": "Chalitda Warapinpunturak",
     "image": "images/faculty/Chalitda_Warapinpunturak.jpg",
     "room": "",
@@ -220,7 +220,7 @@
     "y": 50
   },
   {
-    "name_th": "",
+    "name_th": "Suthamanee Thanaboonruang",
     "name_en": "Suthamanee Thanaboonruang",
     "image": "images/faculty/Suthamanee_Thanaboonruang.jpg",
     "room": "",
@@ -232,7 +232,7 @@
     "y": 41
   },
 {
-    "name_th": "",
+    "name_th": "Lanliya Phraepanichawat",
     "name_en": "Lanliya Phraepanichawat",
     "image": "images/faculty/Lanliya_Phraepanichawat.jpg",
     "room": "",
@@ -247,7 +247,7 @@
 
     "IBM": [
   {
-    "name_th": "",
+    "name_th": "Waewwan La-ongsri",
     "name_en": "Waewwan La-ongsri",
     "image": "images/faculty/Waewwan_La-ongsri.jpg",
     "room": "",
@@ -259,7 +259,7 @@
     "y": 41
   },
   {
-    "name_th": "",
+    "name_th": "Dr. Patarasri Inkhao",
     "name_en": "Dr. Patarasri Inkhao",
     "image": "images/faculty/Dr._Patarasri_Inkhao.png",
     "room": "",
@@ -271,7 +271,7 @@
     "y": 41
   },
   {
-    "name_th": "",
+    "name_th": "Waranya La-ongsri",
     "name_en": "Waranya La-ongsri",
     "image": "images/faculty/Waranya_La-ongsri.jpg",
     "room": "",
@@ -283,7 +283,7 @@
     "y": 45
   },
         {
-    "name_th": "",
+    "name_th": "Paveena Dangviroon",
     "name_en": "Paveena Dangviroon",
     "image": "images/faculty/Paveena_Dangviroon.jpg",
     "room": "",
@@ -295,7 +295,7 @@
     "y": 53
   },
   {
-    "name_th": "",
+    "name_th": "Mr.Janak Nandan Pandey",
     "name_en": "Mr.Janak Nandan Pandey",
     "image": "images/faculty/Mr.Janak_Nandan_Pandey.jpg",
     "room": "",
@@ -307,7 +307,7 @@
     "y": 53
   },
   {
-    "name_th": "",
+    "name_th": "Mr.Harloi Tungao",
     "name_en": "Mr.Harloi Tungao",
     "image": "images/faculty/Mr.Harloi_Tungao.jpg",
     "room": "",
@@ -323,7 +323,7 @@
 
     "BC": [
      {
-    "name_th": "",
+    "name_th": "Kittirat Pottraitip",
     "name_en": "Kittirat Pottraitip",
     "image": "images/faculty/Kittirat_Pottraitip.jpg",
     "room": "",
@@ -335,7 +335,7 @@
     "y": 25
   },
   {
-    "name_th": "",
+    "name_th": "Tunyanusorn Suphasa",
     "name_en": "Tunyanusorn Suphasa",
     "image": "images/faculty/Tunyanusorn_Suphasa.jpg",
     "room": "",
@@ -347,7 +347,7 @@
     "y": 22
   },
   {
-    "name_th": "",
+    "name_th": "Patcharaporn Chaowanapoonpol",
     "name_en": "Patcharaporn Chaowanapoonpol",
     "image": "images/faculty/Patcharaporn_Chaowanapoonpol.jpg",
     "room": "",
@@ -359,7 +359,7 @@
     "y": 29
   },
   {
-    "name_th": "",
+    "name_th": "Chaiyapattarasurawong Wongla",
     "name_en": "Chaiyapattarasurawong Wongla",
     "image": "images/faculty/Chaiyapattarasurawong_Wongla.jpg",
     "room": "",
@@ -371,7 +371,7 @@
     "y": 11
   },
   {
-    "name_th": "",
+    "name_th": "Dr. Kamonchanok Tosanguan",
     "name_en": "Dr. Kamonchanok Tosanguan",
     "image": "images/faculty/Dr._Kamonchanok_Tosanguan.jpg",
     "room": "",
@@ -386,7 +386,7 @@
 
     "EIC": [
     {
-    "name_th": "",
+    "name_th": "Thanyalak Kumprom",
     "name_en": "Thanyalak Kumprom",
     "image": "images/faculty/Thanyalak_Kumprom.jpg",
     "room": "",
@@ -398,7 +398,7 @@
     "y": 18
   },
   {
-    "name_th": "",
+    "name_th": "Kamonwan Sangseekaew",
     "name_en": "Kamonwan Sangseekaew",
     "image": "images/faculty/Kamonwan_Sangseekaew.jpg",
     "room": "",
@@ -410,7 +410,7 @@
     "y": 60
   },
   {
-    "name_th": "",
+    "name_th": "Nadta Sasithorn",
     "name_en": "Nadta Sasithorn",
     "image": "images/faculty/Nadta_Sasithorn.jpg",
     "room": "",
@@ -422,7 +422,7 @@
     "y": 18
   },
   {
-    "name_th": "",
+    "name_th": "Panupong Intawong",
     "name_en": "Panupong Intawong",
     "image": "images/faculty/Panupong_Intawong.jpg",
     "room": "",
@@ -434,7 +434,7 @@
     "y": 25
   },
   {
-    "name_th": "",
+    "name_th": "Weerawat Lertromyanant",
     "name_en": "Weerawat Lertromyanant",
     "image": "images/faculty/Weerawat_Lertromyanant.jpg",
     "room": "",
@@ -446,7 +446,7 @@
     "y": 28
   },
   {
-    "name_th": "",
+    "name_th": "Tifani Yuris Signori",
     "name_en": "Tifani Yuris Signori",
     "image": "images/faculty/Tifani_Yuris_Signori.jpg",
     "room": "",
@@ -461,7 +461,7 @@
 
     "BTF": [
 {
-    "name_th": "",
+    "name_th": "Yaowarat Ruteerayuth",
     "name_en": "Yaowarat Ruteerayuth",
     "image": "images/faculty/Yaowarat_Ruteerayuth.jpg",
     "room": "",
@@ -473,7 +473,7 @@
     "y": 22
   },
   {
-    "name_th": "",
+    "name_th": "Phusatchi Kantabupha",
     "name_en": "Phusatchi Kantabupha",
     "image": "images/faculty/Phusatchi_Kantabupha.jpg",
     "room": "",
@@ -485,7 +485,7 @@
     "y": 18
   },
   {
-    "name_th": "",
+    "name_th": "Kaninnaworathan Chairob",
     "name_en": "Kaninnaworathan Chairob",
     "image": "images/faculty/Kaninnaworathan_Chairob.jpg",
     "room": "",
@@ -497,7 +497,7 @@
     "y": 37
   },
   {
-    "name_th": "",
+    "name_th": "Dr.Qingya Li",
     "name_en": "Dr.Qingya Li",
     "image": "images/faculty/Dr.Qingya_Li.jpg",
     "room": "",
@@ -508,18 +508,7 @@
     "x": 15,
     "y": 34
   },
-  {
-    "name_th": "",
-    "name_en": "Dr. Suchanya Wongwes",
-    "image": "images/faculty/Dr._Suchanya_Wongwes.jpg",
-    "room": "",
-    "desk": "",
-    "status": "available",
-    "detail_th": "",
-    "detail_en": "",
-    "x": 35,
-    "y": 15
-  }
+
     ]
   }
 }
