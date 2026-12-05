@@ -7,6 +7,7 @@ var historyStack = [
 ];
 
 var idleTimer = null;
+var attractModeActive = false;
 
 document.addEventListener(
     "DOMContentLoaded",
