@@ -845,21 +845,6 @@ border-radius:24px;
     opacity:1;
 }
 
-.attract-content{
-
- height:100%;
-
- display:flex;
-
- flex-direction:column;
-
- justify-content:center;
-
- align-items:center;
-
- text-align:center;
-}
-
 .attract-logo{
 
  width:220px;
@@ -920,10 +905,41 @@ border-radius:24px;
 }
 .attract-overlay{
 
-    background:
-    linear-gradient(
-        to bottom,
-        rgba(7,28,59,0.30),
-        rgba(7,28,59,0.65)
-    );
+ position:absolute;
+
+ inset:0;
+
+ display:flex;
+
+ flex-direction:column;
+
+ justify-content:center;
+
+ align-items:center;
+
+ text-align:center;
+
+ color:white;
+
+ background:
+ linear-gradient(
+    to bottom,
+    rgba(7,28,59,0.25),
+    rgba(7,28,59,0.55)
+ );
+
+ z-index:2;
+}
+.attract-overlay h1{
+
+ font-size:4rem;
+
+ margin:20px 0 10px;
+}
+
+.attract-overlay p{
+
+ font-size:1.6rem;
+
+ margin:0;
 }
