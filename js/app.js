@@ -99,7 +99,11 @@ function setupButtons(){
 
     startIdleTimer();
 
-}
+        document
+        .getElementById("attract-mode")
+        .onclick = hideAttractMode;
+        
+        }
 
 function buildOfficeList(){
 
@@ -625,17 +629,24 @@ function startIdleTimer(){
 
 function resetIdleTimer(){
 
-    clearTimeout(
-        idleTimer
-    );
+ if(attractModeActive){
 
-    idleTimer =
-        setTimeout(
-            goHome,
-            60000
-        );
+ hideAttractMode();
+
+ }
+
+ clearTimeout(
+ idleTimer
+ );
+
+ idleTimer =
+ setTimeout(
+ showAttractMode,
+ 60000
+ );
 
 }
+
 
 function setupAutoRefresh(){
 
@@ -650,5 +661,40 @@ function setupAutoRefresh(){
         1800000
 
     );
+
+}
+function showAttractMode(){
+
+ goHome();
+
+ attractModeActive = true;
+
+ var attract =
+ document.getElementById(
+ "attract-mode"
+ );
+
+ if(attract){
+
+  attract.style.display =
+  "block";
+ }
+
+}
+
+function hideAttractMode(){
+
+ attractModeActive = false;
+
+ var attract =
+ document.getElementById(
+ "attract-mode"
+ );
+
+ if(attract){
+
+  attract.style.display =
+  "none";
+ }
 
 }
