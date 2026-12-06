@@ -853,3 +853,15 @@ function hideAttractMode(){
  }
 
 }
+
+function rateService(score){
+
+ alert(
+  "Thank you for your feedback! (" +
+  score +
+  "/5)"
+ );
+
+ goHome();
+
+}
