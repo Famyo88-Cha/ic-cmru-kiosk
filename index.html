@@ -47,6 +47,11 @@
 
         <div class="header-left">
 
+            
+
+
+
+            
             <button
                 id="homeBtn"
                 class="icon-btn"
@@ -202,6 +207,28 @@
 
                 </button>
 
+                <button
+                     class="main-menu-btn"
+                     data-target="screen-evaluation">
+
+                 <div class="icon-wrapper">
+                      <i class="fa-solid fa-star"></i>
+                 </div>
+
+                 <div class="menu-text-wrapper">
+
+                      <h3>
+                       Service Evaluation
+                      </h3>
+
+                      <p>
+                       Rate our service
+                      </p>
+
+                 </div>
+
+            </button>
+
             </div>
 
         </section>
@@ -316,6 +343,49 @@
 
         </section>
 
+        <section
+         id="screen-evaluation"
+         class="screen">
+        
+             <h2 class="section-title">
+              Service Evaluation
+             </h2>
+        
+                 <div class="evaluation-container">
+                
+                  <p>
+                   How was our service today?
+                  </p>
+        
+                  <div class="rating-buttons">
+        
+                       <button onclick="rateService(5)">
+                        ⭐⭐⭐⭐⭐
+                       </button>
+        
+                       <button onclick="rateService(4)">
+                        ⭐⭐⭐⭐
+                       </button>
+                    
+                       <button onclick="rateService(3)">
+                        ⭐⭐⭐
+                       </button>
+                    
+                       <button onclick="rateService(2)">
+                        ⭐⭐
+                       </button>
+                    
+                       <button onclick="rateService(1)">
+                        ⭐
+                       </button>
+        
+                </div>
+        
+             </div>
+        
+        </section>
+
+        
         <!-- MAP -->
 
         <section
