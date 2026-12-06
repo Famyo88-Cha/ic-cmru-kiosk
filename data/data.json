@@ -64,21 +64,31 @@
         "enabled": true,
         "url": ""
       },
-      "staff": [
+ "staff": [        
         {
           "name_th": "สุทธิพงษ์ อำภา (พี่โอ๋)",
           "name_en": "Suthipong Ampha (P'Ao)",
           "position_th": "นักวิชาการศึกษา",
-          "position_en": "-",
+          "position_en": "Student Affairs Officer",
           "image": "images/faculty/Phichaya.jpg",
           "phone": "053-885-555",
           "email": "porntip@cmru.ac.th",
+            "responsibility_th": [
+              "งานรับสมัครนักศึกษา",
+              "การแนะแนว",
+              "ให้ข้อมูลหลักสูตร"
+            ],
+           "responsibility_en": [
+              "Admissions",
+              "Counselling",
+              "Program Information"
+            ],
+          "x": 45,
+          "y": 56,
           "status": "available"
         }
-        
-      ],
-      "x": 35,
-      "y": 70
+      ]
+
     },
     {
       "id": "admissions",
@@ -99,21 +109,31 @@
         "enabled": true,
         "url": ""
       },
-      "staff": [        
+ "staff": [        
         {
           "name_th": "สุทธิพงษ์ อำภา (พี่โอ๋)",
           "name_en": "Suthipong Ampha (P'Ao)",
           "position_th": "นักวิชาการศึกษา",
-          "position_en": "-",
+          "position_en": "Student Affairs Officer",
           "image": "images/faculty/Phichaya.jpg",
           "phone": "053-885-555",
           "email": "porntip@cmru.ac.th",
+            "responsibility_th": [
+              "งานรับสมัครนักศึกษา",
+              "การแนะแนว",
+              "ให้ข้อมูลหลักสูตร"
+            ],
+           "responsibility_en": [
+              "Admissions",
+              "Counselling",
+              "Program Information"
+            ],
+          "x": 45,
+          "y": 56,
           "status": "available"
         }
-      ],
-      
-      "x": 35,
-      "y": 70
+      ]
+
     },
     {
       "id": "visa",
@@ -178,21 +198,54 @@
         "enabled": true,
         "url": ""
       },
-      "staff": [
+      
+ "staff": [        
         {
           "name_th": "สุทธิพงษ์ อำภา (พี่โอ๋)",
           "name_en": "Suthipong Ampha (P'Ao)",
           "position_th": "นักวิชาการศึกษา",
-          "position_en": "-",
+          "position_en": "Student Affairs Officer",
           "image": "images/faculty/Phichaya.jpg",
           "phone": "053-885-555",
           "email": "porntip@cmru.ac.th",
+            "responsibility_th": [
+              "งานรับสมัครนักศึกษา",
+              "การแนะแนว",
+              "ให้ข้อมูลหลักสูตร"
+            ],
+           "responsibility_en": [
+              "Admissions",
+              "Counselling",
+              "Program Information"
+            ],
+          "x": 45,
+          "y": 56,
+          "status": "available"
+        },
+        {
+          "name_th": "สุทธิพงษ์ อำภา (พี่โอ๋)",
+          "name_en": "Suthipong Ampha (P'Ao)",
+          "position_th": "นักวิชาการศึกษา",
+          "position_en": "Student Affairs Officer",
+          "image": "images/faculty/Phichaya.jpg",
+          "phone": "053-885-555",
+          "email": "porntip@cmru.ac.th",
+            "responsibility_th": [
+              "งานรับสมัครนักศึกษา",
+              "การแนะแนว",
+              "ให้ข้อมูลหลักสูตร"
+            ],
+           "responsibility_en": [
+              "Admissions",
+              "Counselling",
+              "Program Information"
+            ],
+          "x": 45,
+          "y": 56,
           "status": "available"
         }
-        
-      ],
-      "x": 20,
-      "y": 75
+      ]
+
     },
     {
       "id": "general",
@@ -213,22 +266,30 @@
         "enabled": true,
         "url": ""
       },
-      "staff": [
+    "staff": [        
         {
           "name_th": "สุทธิพงษ์ อำภา (พี่โอ๋)",
           "name_en": "Suthipong Ampha (P'Ao)",
           "position_th": "นักวิชาการศึกษา",
-          "position_en": "-",
+          "position_en": "Student Affairs Officer",
           "image": "images/faculty/Phichaya.jpg",
           "phone": "053-885-555",
           "email": "porntip@cmru.ac.th",
+            "responsibility_th": [
+              "งานรับสมัครนักศึกษา",
+              "การแนะแนว",
+              "ให้ข้อมูลหลักสูตร"
+            ],
+           "responsibility_en": [
+              "Admissions",
+              "Counselling",
+              "Program Information"
+            ],
+          "x": 45,
+          "y": 56,
           "status": "available"
         }
-        
-      ],
-      "x": 30,
-      "y": 65
-    }
+      ]
   ],
   "programs": [
     "ABM",
