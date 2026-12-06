@@ -86,7 +86,7 @@
           "x": 45,
           "y": 56,
           "status": "available"
-        }
+           }
       ]
 
     },
@@ -244,8 +244,10 @@
           "x": 45,
           "y": 56,
           "status": "available"
-        }
+          }
       ]
+
+    },
   ],
   "programs": [
     "ABM",
