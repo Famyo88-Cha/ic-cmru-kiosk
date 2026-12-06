@@ -65,7 +65,19 @@
         "enabled": true,
         "url": ""
       },
-      "staff": [],
+      "staff": [        
+        {
+          "name_th": "สุทธิพงษ์ อำภา (พี่โอ๋)",
+          "name_en": "Suthipong Ampha (P'Ao)",
+          "position_th": "นักวิชาการศึกษา",
+          "position_en": "-",
+          "image": "images/faculty/Phichaya.jpg",
+          "phone": "053-885-555",
+          "email": "porntip@cmru.ac.th",
+          "status": "available"
+        }
+      ],
+      
       "x": 35,
       "y": 70
     },
