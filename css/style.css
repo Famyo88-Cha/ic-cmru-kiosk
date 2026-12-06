@@ -948,3 +948,23 @@ border-radius:24px;
 
  margin:0;
 }
+.staff-text{
+
+ display:flex;
+
+ flex-direction:column;
+}
+
+.staff-name{
+
+ font-weight:600;
+}
+
+.staff-position{
+
+ font-size:.9rem;
+
+ color:#666;
+
+ margin-top:4px;
+}
