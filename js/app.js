@@ -242,7 +242,7 @@ function buildOfficeList(){
                     
                         "<br><br>" +
                     
-                        person.responsibility_th.join("<br>")
+                        (person.responsibility_th || []).join("<br>")
                     
                         :
                     
@@ -250,7 +250,7 @@ function buildOfficeList(){
                     
                         "<br><br>" +
                     
-                        person.responsibility_en.join("<br>")
+                        (person.responsibility_en || []).join("<br>")
                     
                        ),
                     
