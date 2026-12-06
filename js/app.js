@@ -854,14 +854,29 @@ function hideAttractMode(){
 
 }
 
+let evaluations = [];
 function rateService(score){
 
+ evaluations.push({
+
+  score: score,
+
+  datetime:
+   new Date().toISOString()
+
+ });
+
+ console.log(
+  evaluations
+ );
+
  alert(
-  "Thank you for your feedback! (" +
-  score +
-  "/5)"
+  "Thank you for your feedback!"
  );
 
  goHome();
 
 }
+
+
+
