@@ -137,7 +137,134 @@ function buildOfficeList(){
     }
 
 }
+     function showStaff(office){
 
+                     document
+                     .getElementById(
+                      "staff-title"
+                     )
+                     .innerHTML =
+                     office.name[currentLang];
+                    
+                     var container =
+                     document
+                     .getElementById(
+                      "staff-list"
+                     );
+                    
+                     container.innerHTML = "";
+                    
+                     var staff =
+                     office.staff || [];
+                    
+                     var i;
+                    
+                     for(i=0;i<staff.length;i++){
+                    
+                      createStaffCard(
+                       container,
+                       staff[i]
+                      );
+                    
+                     }
+                    
+                     navigateTo(
+                      "screen-staff"
+                     );
+                    
+                    }
+
+                function createStaffCard(
+                     container,
+                     person
+                    ){
+                    
+                     var item =
+                     document.createElement(
+                      "div"
+                     );
+                    
+                     item.className =
+                     "list-item instructor-item";
+                    
+                     item.innerHTML =
+                    
+                     "<div class='instructor-info'>"
+                    
+                     +
+                    
+                     "<img src='" +
+                     person.image +
+                     "' class='instructor-img'>"
+                    
+                     +
+                    
+                     "<span>" +
+                    
+                     (
+                      currentLang==="th"
+                      ? person.name_th
+                      : person.name_en
+                     )
+                    
+                     +
+                    
+                     "</span>"
+                    
+                     +
+                    
+                     "</div>"
+                    
+                     +
+                    
+                     "<i class='fa-solid fa-location-dot'></i>";
+                    
+                     item.onclick =
+                     function(){
+                    
+                      showMap(
+                    
+                       currentLang==="th"
+                       ? person.name_th
+                       : person.name_en,
+                    
+                       person.x,
+                    
+                       person.y,
+                    
+                       (
+                    
+                        currentLang==="th"
+                    
+                        ?
+                    
+                        person.position_th +
+                    
+                        "<br><br>" +
+                    
+                        person.responsibility_th.join("<br>")
+                    
+                        :
+                    
+                        person.position_en +
+                    
+                        "<br><br>" +
+                    
+                        person.responsibility_en.join("<br>")
+                    
+                       ),
+                    
+                       person.image
+                    
+                      );
+                    
+                     };
+                    
+                     container.appendChild(
+                      item
+                     );
+                    
+                    }
 function createOfficeButton(
     container,
     office
