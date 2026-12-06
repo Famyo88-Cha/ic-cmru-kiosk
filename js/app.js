@@ -187,7 +187,7 @@ function buildOfficeList(){
                      item.className =
                      "list-item instructor-item";
                     
-                     item.innerHTML =
+                    item.innerHTML =
                     
                      "<div class='instructor-info'>"
                     
@@ -199,7 +199,11 @@ function buildOfficeList(){
                     
                      +
                     
-                     "<span>" +
+                     "<div class='staff-text'>"
+                    
+                     +
+                    
+                     "<span class='staff-name'>" +
                     
                      (
                       currentLang==="th"
@@ -213,12 +217,30 @@ function buildOfficeList(){
                     
                      +
                     
+                     "<div class='staff-position'>" +
+                    
+                     (
+                      currentLang==="th"
+                      ? person.position_th
+                      : person.position_en
+                     )
+                    
+                     +
+                    
+                     "</div>"
+                    
+                     +
+                    
+                     "</div>"
+                    
+                     +
+                    
                      "</div>"
                     
                      +
                     
                      "<i class='fa-solid fa-location-dot'></i>";
-                    
+                                        
                      item.onclick =
                      function(){
                     
